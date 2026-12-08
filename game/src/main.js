@@ -3,7 +3,7 @@
 // You coach the Harbor Teal boots on the pitch: WASD/arrows move the
 // ringed player, Shift sprints, Space shoots toward the mouse (or the
 // far goal), X passes to the best-placed teammate. Ninety game minutes
-// run in about two and a half real minutes; most goals lifts the cup.
+// run in about two and a half real minutes; most goals lift the cup.
 
 const canvas = document.getElementById("game");
 const ctx = canvas.getContext("2d");
